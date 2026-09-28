@@ -1,0 +1,7 @@
+python-jobspy
+google-genai
+playwright
+apscheduler
+python-dotenv
+sqlalchemy
+requests

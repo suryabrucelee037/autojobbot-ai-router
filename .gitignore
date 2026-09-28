@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+*.sqlite3
+job_env/
+.venv/
+*.log
+Java Developer.pdf
